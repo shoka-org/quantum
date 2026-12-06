@@ -1,0 +1,14 @@
+{
+  "name": "quantum",
+  "private": true,
+  "type": "module",
+  "description": "Quantum — an open-source textbook on Shoka",
+  "license": "CC0-1.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check-contents.mjs",
+    "test": "node --test"
+  }
+}

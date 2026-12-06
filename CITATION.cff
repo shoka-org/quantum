@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "この教科書を引用する場合は、以下の情報を使用してください。"
+type: book
+title: "量子"
+abstract: "量子力学の基礎から、量子計算・通信・センシング、実装、耐量子暗号、産業と社会までを体系的に扱うオープンソース教科書（Shoka 所蔵）。"
+authors:
+  - name: "The Shoka Quantum Contributors"
+repository-code: "https://github.com/shoka-org/quantum"
+url: "https://shoka-org.github.io/quantum/"
+license: CC0-1.0
+keywords:
+  - quantum mechanics
+  - quantum information
+  - quantum computing
+  - post-quantum cryptography
+  - open textbook
+  - open educational resources
